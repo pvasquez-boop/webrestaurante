@@ -1,0 +1,512 @@
+/* CONFIGURACIÓN GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+
+body{
+    background:#121212;
+    color:white;
+}
+
+
+
+/* HEADER */
+
+header{
+
+    background:#1e1e1e;
+    padding:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:sticky;
+    top:0;
+
+    z-index:100;
+
+}
+
+
+
+header h1{
+
+    color:#ff7b00;
+
+}
+
+
+
+/* MENU NAVEGACIÓN */
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 15px;
+
+    transition:0.3s;
+
+}
+
+
+
+nav a:hover{
+
+    color:#ff7b00;
+
+}
+
+
+
+/* SECCIÓN PRINCIPAL */
+
+.hero{
+
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.7),
+    rgba(0,0,0,.7)
+    ),
+    url("fondo.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+
+
+.hero h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hero p{
+
+    font-size:20px;
+
+    color:#ccc;
+
+}
+
+
+
+/* BOTONES */
+
+button{
+
+    margin-top:15px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#ff7b00;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#ff9900;
+
+    transform:scale(1.1);
+
+    box-shadow:0 0 15px #ff7b00;
+
+}
+
+
+
+/* SECCIONES */
+
+section{
+
+    padding:50px 10%;
+
+}
+
+
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#ff7b00;
+
+}
+
+
+
+/* MENU */
+
+.comidas{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+/* TARJETAS */
+
+.card{
+
+    background:#1e1e1e;
+
+    width:280px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    animation:subir 1s;
+
+    overflow:hidden;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:0 10px 30px black;
+
+}
+
+
+
+.card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    display:block;
+
+    transition:.4s;
+
+}
+
+
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.card h3{
+
+    margin:15px 0;
+
+}
+
+
+
+.stars{
+
+    color:gold;
+
+    font-size:25px;
+
+}
+
+
+
+/* OPINIONES */
+
+#opiniones{
+
+    background:#181818;
+
+    text-align:center;
+
+}
+
+
+
+input,
+textarea{
+
+    width:80%;
+
+    max-width:500px;
+
+    padding:15px;
+
+    margin:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2a2a2a;
+
+    color:white;
+
+}
+
+
+
+textarea{
+
+    height:100px;
+
+}
+
+
+
+.comentario{
+
+    background:#222;
+
+    margin:15px auto;
+
+    padding:15px;
+
+    max-width:500px;
+
+    border-radius:15px;
+
+}
+
+
+
+/* CHAT */
+
+#chat{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    width:300px;
+
+    background:#1e1e1e;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 20px black;
+
+    z-index:200;
+
+}
+
+
+
+#chatHeader{
+
+    background:#ff7b00;
+
+    padding:15px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+
+
+
+#mensajes{
+
+    height:200px;
+
+    overflow:auto;
+
+    padding:15px;
+
+}
+
+
+
+#mensajeUsuario{
+
+    width:70%;
+
+    margin:10px;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+    background:#000;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+
+
+/* ANIMACIONES */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+@keyframes subir{
+
+    from{
+
+        transform:translateY(50px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+/* CELULARES */
+
+@media(max-width:700px){
+
+
+header{
+
+    flex-direction:column;
+
+}
+
+
+
+nav{
+
+    margin-top:15px;
+
+}
+
+
+
+nav a{
+
+    margin:5px;
+
+    display:inline-block;
+
+}
+
+
+
+.hero h2{
+
+    font-size:30px;
+
+}
+
+
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+
+
+.card{
+
+    width:90%;
+
+}
+
+
+
+#chat{
+
+    width:90%;
+
+    right:5%;
+
+}
+
+
+}
